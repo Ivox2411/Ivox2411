@@ -22,7 +22,7 @@ $ whoami
 Ivano - Discord bot developer
 
 $ focus
-community tooling: tickets, roles, logs, clean permissions
+tickets, roles, logs, permissions
 
 $ now
 building for Mainhattan and POLITIVO
@@ -66,8 +66,10 @@ building for Mainhattan and POLITIVO
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ivox2411&layout=compact&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C9D1D9" alt="Top languages" />
 </div>
 
+<br />
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ivox2411&bg_color=0D1117&color=7AA2F7&line=7AA2F7&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ivox2411&theme=tokyonight" alt="Profile summary" />
 </div>
 
 ## Contact
