@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E2A4A,100:7AA2F7&height=200&section=header&text=Ivano&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Discord%20bot%20%26%20Roblox%20Studio%20developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E2A4A,100:7AA2F7&height=200&section=header&text=Ivano&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Discord%20bot%20and%20Roblox%20Studio%20developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Header" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=7AA2F7&center=true&vCenter=true&width=680&lines=Discord+bots+%26+Roblox+Studio;Game+developer+%26+TikTok+content;Interests:+economy,+politics,+history,+biology" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=7AA2F7&center=true&vCenter=true&width=680&lines=Discord+bots+and+Roblox+Studio;Game+developer+and+TikTok+content;Interests:+economy,+politics,+history,+biology" alt="Typing SVG" />
 </div>
 
 <br />
