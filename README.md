@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E2A4A,100:7AA2F7&height=200&section=header&text=Ivano&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Discord%20bot%20developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E2A4A,100:7AA2F7&height=200&section=header&text=Ivano&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Discord%20bot%20%26%20Roblox%20Studio%20developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Header" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Discord+bots+with+Node.js+and+discord.js;Mainhattan+%C2%B7+POLITIVO;Clean+code.+Clear+permissions.+Happy+community." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=7AA2F7&center=true&vCenter=true&width=680&lines=Discord+bots+%26+Roblox+Studio;Game+developer+%26+TikTok+content;Interests:+economy,+politics,+history,+biology" alt="Typing SVG" />
 </div>
 
 <br />
@@ -21,8 +21,12 @@
 $ whoami
 Ivano - Discord bot developer
 
-$ focus
-tickets, roles, logs, permissions
+$ roles
+roblox studio developer, game developer
+social media, tiktok
+
+$ interests
+economy, politics, history, biology
 
 $ now
 building for Mainhattan and POLITIVO
@@ -32,9 +36,17 @@ building for Mainhattan and POLITIVO
 
 | | |
 | :--- | :--- |
-| 🤖 **Bots** | Ticket systems, reaction roles, logs and moderation helpers with Node.js and discord.js. |
+| 🤖 **Discord bots** | Ticket systems, reaction roles, logs and moderation helpers with Node.js and discord.js. |
+| 🎮 **Roblox Studio** | Builds and scripts in Roblox Studio. |
+| 🕹️ **Game development** | Game ideas, systems and small prototypes. |
+| 📱 **Social media** | TikTok videos and content planning. |
 | 🔐 **Server setup** | Clean roles and channel permissions. Members read, the leadership writes, the team works in private. |
-| 🧩 **Tooling** | Small scripts that do the boring work: cleanup, backups, checks. |
+
+## Interests
+
+<div align="center">
+  📈 <b>Economy</b> &nbsp;·&nbsp; 🏛️ <b>Politics</b> &nbsp;·&nbsp; 📜 <b>History</b> &nbsp;·&nbsp; 🧬 <b>Biology</b>
+</div>
 
 ## Stack
 
@@ -47,8 +59,8 @@ building for Mainhattan and POLITIVO
 <div align="center">
   <img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=node.js&logoColor=5FA04E" alt="Node.js" />
   <img src="https://img.shields.io/badge/discord.js-0D1117?style=flat-square&logo=discord&logoColor=5865F2" alt="discord.js" />
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Roblox_Studio-0D1117?style=flat-square&logo=robloxstudio&logoColor=FFFFFF" alt="Roblox Studio" />
+  <img src="https://img.shields.io/badge/TikTok-0D1117?style=flat-square&logo=tiktok&logoColor=FFFFFF" alt="TikTok" />
 </div>
 
 ## Featured project
