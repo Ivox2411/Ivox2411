@@ -59,14 +59,7 @@ building for Mainhattan and POLITIVO
   </a>
 </div>
 
-## Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ivox2411&show_icons=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=7AA2F7&icon_color=7AA2F7&text_color=C9D1D9&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ivox2411&layout=compact&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C9D1D9" alt="Top languages" />
-</div>
-
-<br />
+## Activity
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ivox2411&theme=tokyonight" alt="Profile summary" />
